@@ -1,0 +1,57 @@
+/* src/components/ProductList.css */
+.list-container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  font-family: system-ui, sans-serif;
+}
+
+.filtros-panel {
+  background-color: #f1f5f9;
+  padding: 1.2rem;
+  border-radius: 10px;
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.filtro-grupo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+.filtro-select {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  background-color: white;
+  font-size: 1rem;
+  outline: none;
+  cursor: pointer;
+}
+
+.filtro-checkbox {
+  width: 1.2rem;
+  height: 1.2rem;
+  cursor: pointer;
+}
+
+.no-productos {
+  text-align: center;
+  padding: 3rem;
+  background-color: #fee2e2;
+  color: #991b1b;
+  border-radius: 8px;
+  border: 1px dashed #fca5a5;
+  font-size: 1.2rem;
+  font-weight: bold;
+  max-width: 400px;
+  margin: 2rem auto;
+}

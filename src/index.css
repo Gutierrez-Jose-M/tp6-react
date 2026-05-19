@@ -1,0 +1,70 @@
+:root {
+  --bg-principal: #f8fafc;
+  --bg-card: #ffffff;
+  --color-texto: #1e293b;
+  --color-mutado: #64748b;
+  
+  /* Paleta de interacción */
+  --primario: #6366f1;
+  --primario-hover: #4f46e5;
+  --exito: #10b981;
+  --error: #ef4444;
+  --borde: #e2e8f0;
+
+  /* Sombras y bordes */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+  --radius: 12px;
+  
+  --fuente: 'system-ui', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* 2. Reset Universal */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--fuente);
+  background-color: var(--bg-principal);
+  color: var(--color-texto);
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+/* 3. Estilos de Layout Coherentes */
+main {
+  padding: 2rem max(20px, 5%);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h2 {
+  text-align: center;
+  color: var(--color-texto);
+  margin: 3rem 0 1.5rem 0;
+  font-size: 1.75rem;
+  font-weight: 700;
+  position: relative;
+}
+
+hr {
+  margin: 4rem 0;
+  border: 0;
+  border-top: 2px dashed var(--borde);
+}
+
+/* Inputs y Botones con feedback visual en focus */
+input, select, textarea {
+  font-family: inherit;
+  transition: all 0.2s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--primario) !important;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2) !important;
+}

@@ -1,0 +1,66 @@
+/* src/components/Contador.css */
+.contador-container {
+  text-align: center;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 2rem;
+  max-width: 350px;
+  margin: 2rem auto;
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.contador-titulo {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+/* El número cambiará de clase según el estado */
+.numero {
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin: 1rem 0;
+  transition: color 0.3s ease;
+}
+
+.verde {
+  color: #27ae60;
+}
+
+.rojo {
+  color: #c0392b;
+}
+
+/* Estilos de los botones */
+.botones-panel {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.btn {
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-sumar { background-color: #2ecc71; color: white; }
+.btn-sumar:hover { background-color: #27ae60; }
+
+.btn-restar { background-color: #e74c3c; color: white; }
+.btn-restar:hover { background-color: #c0392b; }
+
+.btn-reset { background-color: #7f8c8d; color: white; }
+.btn-reset:hover { background-color: #718093; }
+
+/* Estado deshabilitado para cumplir con la consigna (e) */
+.btn:disabled {
+  background-color: #bdc3c7;
+  color: #7f8c8d;
+  cursor: not-allowed;
+}

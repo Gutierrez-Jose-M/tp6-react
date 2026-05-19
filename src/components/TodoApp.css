@@ -1,0 +1,137 @@
+/* src/components/TodoApp.css */
+.todo-container {
+  max-width: 450px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  font-family: system-ui, sans-serif;
+}
+
+.todo-titulo {
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.todo-contador {
+  font-size: 0.9rem;
+  color: #64748b;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+/* Formulario de entrada */
+.todo-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.todo-input {
+  flex: 1;
+  padding: 0.75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.todo-input:focus {
+  border-color: #6366f1;
+}
+
+.todo-btn-add {
+  padding: 0.75rem 1.25rem;
+  background-color: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.todo-btn-add:hover:not(:disabled) {
+  background-color: #4f46e5;
+}
+
+.todo-btn-add:disabled {
+  background-color: #cbd5e1;
+  cursor: not-allowed;
+}
+
+/* Lista de tareas */
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  background-color: #f8fafc;
+  border: 1px solid #f1f5f9;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.todo-item-izquierda {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  flex: 1;
+}
+
+.todo-checkbox {
+  width: 1.15rem;
+  height: 1.15rem;
+  cursor: pointer;
+}
+
+/* Estilizar con tachado CSS para las completadas (f) */
+.todo-texto {
+  font-size: 1rem;
+  color: #334155;
+  transition: all 0.2s;
+}
+
+.todo-texto.completada {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+/* Botón eliminar */
+.todo-btn-del {
+  background: none;
+  border: none;
+  color: #ef4444;
+  font-size: 1.1rem;
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.todo-btn-del:hover {
+  background-color: #fee2e2;
+}
+
+/* Mensaje vacío (f) */
+.todo-vacio {
+  text-align: center;
+  color: #94a3b8;
+  font-style: italic;
+  padding: 1.5rem 0;
+}
